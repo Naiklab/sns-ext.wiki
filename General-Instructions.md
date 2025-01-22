@@ -23,7 +23,7 @@ For Minerva, please use Linux terminal installation instructions and ensure no o
 
     source activate /sc/arion/projects/naiklab/ikjot/conda_envs/sns-ext-base-environment    
 
-***Please ensure miniconda3 is installed and activated before running the source activate command specified below-**
+***Please ensure miniconda3 is installed and activated before running the source activate command specified above-**
 
 
 ## Specify the reference genome.
