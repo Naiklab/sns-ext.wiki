@@ -36,6 +36,10 @@ For Minerva, please use Linux terminal installation instructions and ensure no o
 
     sns-ext/gather-fastqs <fastq_dir>    
 
+## Deactivate base sns-ext environment 
+
+    conda deactivate    
+
 ## Run the analysis using a specific route.
 
     sns-ext/run <route>   
